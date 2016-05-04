@@ -13,8 +13,9 @@
 [süs havuzu](https://www.cilekhavuz.com.tr)
 [süs havuzu yapımı](https://www.cilekhavuz.com.tr)
 [süs havuzu imalatı](https://www.cilekhavuz.com.tr)
-[url=https://www.cilekhavuz.com.tr]buhar odası [/url]
-[url=https://www.cilekhavuz.com.tr]buhar odası yapımı [/url]
-[url=https://www.cilekhavuz.com.tr]buhar odası imalatı [/url]
+[buhar odası imalatı](https://www.cilekhavuz.com.tr)
+[buhar odası yapımı](https://www.cilekhavuz.com.tr)
+[buhar odası](https://www.cilekhavuz.com.tr)
+
 
 
