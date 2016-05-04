@@ -11,15 +11,10 @@
 [türk hamamı yapımı](https://www.cilekhavuz.com.tr)
 [türk hamamı imalatı](https://www.cilekhavuz.com.tr)
 [süs havuzu](https://www.cilekhavuz.com.tr)
-[süs havuzu](https://www.cilekhavuz.com.tr)
-[süs havuzu](https://www.cilekhavuz.com.tr)
-[süs havuzu](https://www.cilekhavuz.com.tr)
-
-[url=https://www.cilekhavuz.com.tr]türk hamamı yapımı [/url]
-[url=https://www.cilekhavuz.com.tr]türk hamamı imalatı [/url]
-[url=https://www.cilekhavuz.com.tr]süs havuzu [/url]
-[url=https://www.cilekhavuz.com.tr]süs havuzu yapımı [/url]
-[url=https://www.cilekhavuz.com.tr]süs havuzu imalatı[/url]
+[süs havuzu yapımı](https://www.cilekhavuz.com.tr)
+[süs havuzu imalatı](https://www.cilekhavuz.com.tr)
 [url=https://www.cilekhavuz.com.tr]buhar odası [/url]
 [url=https://www.cilekhavuz.com.tr]buhar odası yapımı [/url]
-[url=https://www.cilekhavuz.com.tr]buhar odası imalatı[/url]
+[url=https://www.cilekhavuz.com.tr]buhar odası imalatı [/url]
+
+
